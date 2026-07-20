@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 仮想環境
+.venv/
+venv/
+
+# SQLite データベース（自動生成）
+*.db
